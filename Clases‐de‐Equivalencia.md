@@ -1,12 +1,5 @@
 # Clases de Equivalencia y Valores Límite
 
-## ¿Qué son las clases de equivalencia?
-Grupos de valores que el sistema trata de la misma forma.
-Probar un representante por clase es suficiente, reforzado con valores límite
-(bordes entre clases) donde suelen aparecer errores.
-
----
-
 ## Tabla de clases de equivalencia
 
 | # | Clase | Entrada representativa | Resultado esperado | Test que lo cubre |
