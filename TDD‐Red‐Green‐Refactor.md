@@ -91,38 +91,66 @@ public RegistroResultado registrarJugador(Player player) {
 
 ## Evidencia final
 
+---
+
 ### 🔴 RED — 11 tests fallan
 
-<img width="1343" height="682" alt="image" src="https://github.com/user-attachments/assets/a2e005a0-9505-4c83-8e94-93d3908a6885" />
+**Código inicial (solo devuelve EXITOSO):**
 
-<img width="1385" height="953" alt="image" src="https://github.com/user-attachments/assets/ac35614a-ad1e-4c26-abe4-ce3cccda7b8e" />
+<img width="800" alt="Codigo RED" src="https://github.com/user-attachments/assets/a2e005a0-9505-4c83-8e94-93d3908a6885" />
 
-<img width="1040" height="315" alt="image" src="https://github.com/user-attachments/assets/cf0a2d2c-6581-4519-a712-f46b67110461" />
+**Resultado en terminal — 11 fallos:**
 
-<img width="1137" height="274" alt="image" src="https://github.com/user-attachments/assets/4f7ef5a7-90e9-4ed3-97fd-85577a6dc36f" />
+<img width="800" alt="Terminal RED" src="https://github.com/user-attachments/assets/ac35614a-ad1e-4c26-abe4-ce3cccda7b8e" />
+
+**JaCoCo en terminal:**
+
+<img width="800" alt="JaCoCo terminal RED" src="https://github.com/user-attachments/assets/cf0a2d2c-6581-4519-a712-f46b67110461" />
+
+**Reporte JaCoCo HTML:**
+
+<img width="800" alt="JaCoCo HTML RED" src="https://github.com/user-attachments/assets/4f7ef5a7-90e9-4ed3-97fd-85577a6dc36f" />
 
 ---
 
 ### 🟢 GREEN — 15 tests pasan
 
-<img width="1373" height="930" alt="image" src="https://github.com/user-attachments/assets/ec016016-cf13-4b77-955f-83bc80935c52" />
+**Código actualizado con lógica completa:**
 
-<img width="1323" height="887" alt="image" src="https://github.com/user-attachments/assets/301ad57a-56c5-4923-b843-f4471c675289" />
+<img width="800" alt="Codigo GREEN" src="https://github.com/user-attachments/assets/ec016016-cf13-4b77-955f-83bc80935c52" />
 
-<img width="1457" height="966" alt="image" src="https://github.com/user-attachments/assets/94ebf03c-5789-46be-9cc1-2e0f7f6b84d1" />
+**Código completo GameRegistry:**
 
-<img width="1108" height="322" alt="image" src="https://github.com/user-attachments/assets/cf0b5d00-7f5e-4cb7-9b72-06e495cd68fe" />
+<img width="800" alt="Codigo GREEN 2" src="https://github.com/user-attachments/assets/301ad57a-56c5-4923-b843-f4471c675289" />
 
-<img width="1131" height="286" alt="image" src="https://github.com/user-attachments/assets/cac77e61-a402-4c34-ac6b-760aee16b098" />
+**Resultado en terminal — 0 fallos:**
+
+<img width="800" alt="Terminal GREEN" src="https://github.com/user-attachments/assets/94ebf03c-5789-46be-9cc1-2e0f7f6b84d1" />
+
+**JaCoCo en terminal:**
+
+<img width="800" alt="JaCoCo terminal GREEN" src="https://github.com/user-attachments/assets/cf0b5d00-7f5e-4cb7-9b72-06e495cd68fe" />
+
+**Reporte JaCoCo HTML:**
+
+<img width="800" alt="JaCoCo HTML GREEN" src="https://github.com/user-attachments/assets/cac77e61-a402-4c34-ac6b-760aee16b098" />
 
 ---
 
 ### 🔵 REFACTOR — 15 tests pasan, código limpio
 
-<img width="1608" height="858" alt="image" src="https://github.com/user-attachments/assets/c0cdd108-b5f9-435e-a6c6-17afaeed7b9b" />
+**Código refactorizado con constantes y documentación:**
 
-<img width="1219" height="991" alt="image" src="https://github.com/user-attachments/assets/3a8dfba2-d9da-46b9-a007-d6bfaadeaec0" />
+<img width="800" alt="Codigo REFACTOR" src="https://github.com/user-attachments/assets/c0cdd108-b5f9-435e-a6c6-17afaeed7b9b" />
 
-<img width="1061" height="314" alt="image" src="https://github.com/user-attachments/assets/cd7e4b3b-5260-45d8-a85a-b74765a6e035" />
+**Resultado en terminal — 0 fallos:**
 
-<img width="1153" height="285" alt="image" src="https://github.com/user-attachments/assets/d8c3b74c-060d-41f1-8d13-bbea8a058c30" />
+<img width="800" alt="Terminal REFACTOR" src="https://github.com/user-attachments/assets/3a8dfba2-d9da-46b9-a007-d6bfaadeaec0" />
+
+**JaCoCo en terminal:**
+
+<img width="800" alt="JaCoCo terminal REFACTOR" src="https://github.com/user-attachments/assets/cd7e4b3b-5260-45d8-a85a-b74765a6e035" />
+
+**Reporte JaCoCo HTML:**
+
+<img width="800" alt="JaCoCo HTML REFACTOR" src="https://github.com/user-attachments/assets/d8c3b74c-060d-41f1-8d13-bbea8a058c30" />
