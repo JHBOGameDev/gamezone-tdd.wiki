@@ -32,7 +32,7 @@ BUILD SUCCESS
 
 ## Captura del reporte JaCoCo
 
-**[Arrastra aquí tu captura del reporte JaCoCo HTML]**
+<img width="1153" height="285" alt="image" src="https://github.com/user-attachments/assets/d010b226-585a-4ac6-8dd5-c8492992f0bf" />
 
 ---
 
