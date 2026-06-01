@@ -1,11 +1,5 @@
 # TDD - Red → Green → Refactor
 
-## ¿Qué es TDD?
-Ciclo de desarrollo donde primero se escribe una prueba que falla, luego se implementa
-el código mínimo para que pase, y finalmente se mejora el código sin romper las pruebas.
-
----
-
 ## Iteración 1 - Jugador válido
 
 ### 🔴 RED
