@@ -115,15 +115,11 @@ public RegistroResultado registrarJugador(Player player) {
 
 ### 🟢 GREEN — 15 tests pasan
 
-**Código actualizado con lógica completa:**
+**Código actualizado con lógica completa Parte 1:**
 
 <img width="800" alt="Codigo GREEN" src="https://github.com/user-attachments/assets/ec016016-cf13-4b77-955f-83bc80935c52" />
 
-**Código completo GameRegistry parte 1:**
-
-<img width="1373" height="930" alt="image" src="https://github.com/user-attachments/assets/261f2b97-d8f2-4731-852a-e22e7802edc8" />
-
-**Código completo GameRegistry parte 2:**
+**Código actualizado con lógica completa Parte 2:**
 
 <img width="800" alt="Codigo GREEN 2" src="https://github.com/user-attachments/assets/301ad57a-56c5-4923-b843-f4471c675289" />
 
